@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.ludo_jugnu.twa",
+      "sha256_cert_fingerprints": [
+        "3F:EE:DF:BE:69:42:4D:E4:42:59:FF:BA:45:58:FE:39:0D:A5:6B:E1:38:7A:8C:B1:4B:05:E5:C2:E0:F3:72:4F"
+      ]
+    }
+  }
+]
