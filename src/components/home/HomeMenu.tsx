@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -107,7 +108,26 @@ export default function HomeMenu() {
         </section>
       </div>
 
-      
+      <footer className="mt-10 border-t border-white/10 pt-5 text-center text-xs text-indigo-300/70">
+        <p>
+          
+        </p>
+
+        <nav className="mt-3 flex flex-wrap justify-center gap-x-5 gap-y-3">
+          <Link href="/about" className="underline hover:text-amber-200">
+            About Us
+          </Link>
+          <Link href="/how-to-play" className="underline hover:text-amber-200">
+            How to Play
+          </Link>
+          <Link href="/privacy-policy" className="underline hover:text-amber-200">
+            Privacy Policy
+          </Link>
+          <Link href="/contact" className="underline hover:text-amber-200">
+            Contact Us
+          </Link>
+        </nav>
+      </footer>
 
       {panel && (
         <Sheet title={TITLES[panel]} onClose={close}>
